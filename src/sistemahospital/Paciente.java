@@ -19,40 +19,40 @@ public class Paciente {
    public Paciente(){
    }
    
-   public String getnombre(){
+   public String getNombre(){
           return nombre;
    }
-   public void setnombre(String nombre){
+   public void setNombre(String nombre){
            this.nombre=nombre;
    }
-   public String getapellido(){
+   public String getApellido(){
           return nombre;
    }
-   public void setapellido(String apellido){
+   public void setApellido(String apellido){
            this.apellido=apellido;
    }
-   public int getedad(){
+   public int getEdad(){
           return edad;
    }
-   public void setedad(int edad){
+   public void setEdad(int edad){
            this.edad=edad;
    }
-     public String getdni(){
+     public String getDni(){
           return dni;
      
    }
-   public void setdni(String dni){
+   public void setDni(String dni){
            this.dni=dni;
    }
-   public String getdiagnostico(){
+   public String getDiagnostico(){
           return diagnostico;
    }
-   public void setdiagnostico(String diagnostico){
+   public void setDiagnostico(String diagnostico){
            this.diagnostico=diagnostico;
    }
    public void verDatos(){
-       System.out.println("Paciente nOMBRE: "+this.nombre+" apellido:"+
-                this.apellido+" edad: "+this.edad+" dni:"+this.dni+ "diagnostico: "+this.diagnostico);
+       System.out.println("Paciente NOMBRE: "+this.nombre+" APELLIDO:"+
+                this.apellido+" EDAD: "+this.edad+" DNI:"+this.dni+ "DIAGNOSTICO: "+this.diagnostico);
    }
-   
+
 }

@@ -16,6 +16,9 @@ public class Paciente {
    private String dni;
    private String diagnostico;
    
+   public Paciente(){
+   }
+   
    public String getnombre(){
           return nombre;
    }
@@ -34,16 +37,22 @@ public class Paciente {
    public void setedad(int edad){
            this.edad=edad;
    }
-   
+     public String getdni(){
+          return dni;
+     
+   }
+   public void setdni(String dni){
+           this.dni=dni;
+   }
    public String getdiagnostico(){
-          return nombre;
+          return diagnostico;
    }
    public void setdiagnostico(String diagnostico){
            this.diagnostico=diagnostico;
    }
    public void verDatos(){
        System.out.println("Paciente nOMBRE: "+this.nombre+" apellido:"+
-                this.apellido+" edad: "+this.edad+" diagnostico: "+this.diagnostico);
+                this.apellido+" edad: "+this.edad+" dni:"+this.dni+ "diagnostico: "+this.diagnostico);
    }
    
 }

@@ -10,4 +10,10 @@ package sistemahospital;
  */
 public class Paciente {
     
+   private String nombre;
+   private  String apellido;
+   private int edad;
+   private String dni;
+   private String diagnostico;
+   
 }
